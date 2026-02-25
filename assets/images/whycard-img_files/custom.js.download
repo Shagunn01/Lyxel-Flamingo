@@ -1,0 +1,208 @@
+document.addEventListener("DOMContentLoaded", function () {
+    const burgerMenu = document.querySelector(".burger-menu-icon");
+    const centerNav = document.querySelector(".center-nav");
+    const crossIcon = document.querySelector(".cross-icon");
+
+    burgerMenu.addEventListener("click", function (event) {
+        event.preventDefault();
+        centerNav.classList.toggle("active");
+    });
+
+    crossIcon.addEventListener("click", function () {
+        centerNav.classList.remove("active");
+    });
+});
+
+
+
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+  const tabs = document.querySelectorAll(".prove-tab-slide-item-a");
+  const tabContents = document.querySelectorAll(".right-left-tab-item");
+
+  if (tabs.length > 0 && tabContents.length > 0) {
+      // Initially, hide all tab contents except the first one
+      tabContents.forEach((content, index) => {
+          content.style.display = index === 0 ? "flex" : "none";
+      });
+
+      // Set the first tab as active by default
+      tabs[0].classList.add("active");
+
+      tabs.forEach(tab => {
+          tab.addEventListener("click", function () {
+              const target = this.getAttribute("data-tab");
+
+              // Remove active class from all tabs
+              tabs.forEach(t => t.classList.remove("active"));
+
+              // Hide all tab contents
+              tabContents.forEach(content => content.style.display = "none");
+
+              // Add active class to clicked tab
+              this.classList.add("active");
+
+              // Show the selected tab content
+              const activeContent = document.querySelector(`.right-left-tab-item[data-content="${target}"]`);
+              if (activeContent) {
+                  activeContent.style.display = "flex";
+              }
+          });
+      });
+  }
+});
+
+
+
+
+// accordon
+
+$(document).ready(function () {
+    $(".faq-question").on("click", function () {
+        if ($(this).hasClass("active")) {
+            $(this).removeClass("active");
+            $(this).closest(".faq-accordian-item-a").removeClass("active"); // Remove active from parent
+            $(this).siblings(".faq-answer").slideUp(400);
+        } else {
+            $(".faq-question").removeClass("active");
+            $(".faq-accordian-item-a").removeClass("active"); // Remove active from all
+            $(".faq-answer").slideUp(200);
+
+            $(this).addClass("active");
+            $(this).closest(".faq-accordian-item-a").addClass("active"); // Add active to parent
+            $(this).siblings(".faq-answer").slideDown(400);
+        }
+    });
+});
+
+
+
+jQuery(document).ready(function($) {
+    // Function to open modal
+    function openModal() {
+      $('#contactModal').fadeIn();
+      $('body').css('overflow', 'hidden');
+    }
+
+    // Function to close modal
+    function closeModal() {
+      $('#contactModal').fadeOut();
+      $('body').css('overflow', '');
+    }
+
+    // Open modal on all "Let's Talk" buttons click
+    $('.common-btn a, .nav-btn-mobile a, .desktop-btn a, .mobile-btn a').on('click', function(e) {
+      e.preventDefault();
+      openModal();
+    });
+
+    // Close modal on close button click
+    $('.close-modal').on('click', closeModal);
+
+    // Close modal when clicking outside
+    $(window).on('click', function(e) {
+      if ($(e.target).is('#contactModal')) {
+        closeModal();
+      }
+    });
+
+    // Close modal on escape key
+    $(document).on('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+
+    // Handle form submission
+    $(document).on('wpcf7_form_sent', function() {
+      closeModal();
+    });
+  });
+
+  // Dropdown menu functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const dropdownItems = document.querySelectorAll('.has-dropdown');
+    const isMobile = window.innerWidth <= 991;
+
+    dropdownItems.forEach(item => {
+        const link = item.querySelector('a');
+        const icon = item.querySelector('.dropdown-icon');
+
+        link.addEventListener('click', function(e) {
+            if(isMobile || (window.innerWidth <= 991)) {
+                e.preventDefault();
+                item.classList.toggle('active');
+                
+                // Update the icon content
+                if(icon) {
+                    icon.textContent = item.classList.contains('active') ? '-' : '+';
+                }
+
+                // Close other dropdowns
+                dropdownItems.forEach(otherItem => {
+                    if(otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                        const otherIcon = otherItem.querySelector('.dropdown-icon');
+                        if(otherIcon) {
+                            otherIcon.textContent = '+';
+                        }
+                    }
+                });
+            }
+        });
+    });
+
+    // Handle hover on desktop
+    if(!isMobile) {
+        dropdownItems.forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.dropdown-icon');
+                if(icon) {
+                    icon.textContent = '-';
+                }
+            });
+
+            item.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.dropdown-icon');
+                if(icon) {
+                    icon.textContent = '+';
+                }
+            });
+        });
+    }
+});
+
+
+// Testimonial popup
+  
+  jQuery(document).ready(function () {
+    var thisId = '';
+    jQuery(".testimonial-block").click(function () {
+      thisId = jQuery(this).data('id');
+      jQuery("#contentModal-"+thisId).toggle();
+      jQuery("body").addClass("overflow-h");
+    });
+    jQuery(".close-button-modal").click(function () {
+      jQuery("#contentModal-"+thisId).hide();
+      jQuery("body").removeClass("overflow-h");
+
+    });
+    jQuery(".close-layer").click(function () {
+      jQuery("#contentModal-"+thisId).hide();
+      jQuery("body").removeClass("overflow-h");
+
+    });
+  });
+  
+  jQuery(document).ready(function () {
+    jQuery(".choose-nav-tab").click(function () {
+      let clickedId = jQuery(this).attr("dataId");
+      jQuery(".choose-nav-tab.active").removeClass("active");
+      jQuery(this).addClass("active");
+    });
+  });
+  

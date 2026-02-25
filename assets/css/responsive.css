@@ -1,0 +1,576 @@
+@media(max-width:1299px){
+    .bannerUpperContent h1{
+    font-size:70px;
+    line-height: 70px;
+    font-family: 600;
+    margin: 30px auto;
+    width:840px;
+}
+    .bannerLower{
+        width:80%;
+    }
+}
+
+
+@media (max-width:1024px){
+     .bannerUpperContent h1{
+    font-size:60px;
+    line-height: 60px;
+    font-family: 600;
+    margin: 30px auto;
+    width:720px;
+}
+    .scroll-btn-desktop{
+        display: none;
+    }
+    .bannerRight{
+        display: none;
+    }
+    .bannerLower-text p{
+        font-size: 18px;
+        line-height: 30px;
+    }
+    .footer-future{
+        width: 180px;
+        top: -30px;
+        right: 30px;
+    }
+    .footer-title h2{
+    font-size: 70px;
+    font-weight: 70px;
+}
+.footerContent{
+    gap:20px; 
+}
+}
+@media(max-width:1199px){
+    .bannerUpper{
+        padding-bottom: 250px;
+    }
+    .navbar ul{
+    display: flex;
+    gap:60px;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+    
+}
+@media(max-width:1099px){
+    .bannerUpper{
+        padding-bottom: 210px;
+    }
+}
+@media(max-width:1024px){
+    .bannerUpper{
+        padding-bottom: 290px;
+    }
+    .bannerLaptop{
+        width:65vw;
+    }
+    .footer-para p{
+    font-size: 20px;
+    line-height: 20px;
+    }
+   .lastItem-a img{
+    width:200px;
+    height:auto;
+    }
+    .lastItem-c img{
+    width:35px;
+    height:auto;
+}
+}
+
+@media(max-width:700px){
+    .bannerUpper{
+        padding-bottom: 250px;
+    }
+}
+@media(max-width:650px){
+    .bannerUpper{
+        padding-bottom: 210px;
+    }
+     .footerContent{
+        width:90%;
+    }
+}
+@media(max-width:600px){
+    .bannerUpper{
+        padding-bottom: 180px;
+    }
+}@media(max-width:580px){
+    .bannerUpper{
+        padding-bottom: 190px;
+    }
+}
+@media(max-width:500px){
+    .bannerUpper{
+        padding-bottom: 120px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .bannerUpperContent h1{
+    font-size:50px;
+    line-height: 50px;
+    font-family: 600;
+    margin: 20px auto;
+    width:570px;
+}
+    .bannerLaptop {
+        width: 670px;
+    }
+    .bannerLaptop img{
+        width: 670px;
+        height:auto;
+    }
+     .bannerLower-text p{
+        font-size: 16px;
+        line-height: 28px;
+    }
+    .bannerLower{
+        width:100%;
+    }
+    
+}
+@media screen and (max-width: 767px) {
+    .bannerUpperContent h1 {
+        width: inherit;
+        font-size: 40px;
+        line-height: 40px;
+    }
+        .bannerLaptop {
+        min-width: 300px;
+        width: 100%;
+    }
+    .bannerLaptop img{
+        min-width: 300px;
+        width: 100%;
+    }
+    .footer-future{
+        width: 150px;
+        top: -30px;
+        right: 30px;
+    }
+    .footer-para p{
+    font-size: 18px;
+    line-height: 18px;
+    }
+     .footer-title h2{
+    font-size: 52px;
+    font-weight: 52px;
+}
+    .footerSocialItems{
+        flex-direction: column;
+        gap:25px;
+    }
+    .item2{
+        order:-1;
+    }
+     .lastItem-a img{
+    width:160px;
+    height:auto;
+    }
+     .lastItem-b img{
+    width:90px;
+    height:auto;
+    }
+    .lastItem-c img{
+    width:30px;
+    height:auto;
+    }
+   .footer-last-mobile{
+    padding-top: 30px;
+    display: flex;
+   }
+   .footer-last-desktop{
+    display: none;
+   }
+   .footerSocialItems{
+    padding-top:30px;
+   }
+    /* .bannerUpperContent{
+        padding-bottom: 110px;
+    } */
+}
+
+@media(max-width:991px){
+    .navbar ul li{
+        width: 100%;
+        text-align: center;
+    }
+    .megaMenu{
+        position: relative;
+        /* min-width:10px; */
+        width:100%;
+        /* left:0; */
+    }
+    
+}
+@media (max-width:430px){
+    .bannerUpperContent h1 {
+        font-size: 29px;
+        line-height: 30px;
+    }
+    .bannerUpper{
+        padding-bottom: 80px;
+    }
+    .footer-future{
+        width: 110px;
+        top: -20px;
+        right: 20px;
+    }
+    .footer-title h2{
+   font-size: 39px;
+   font-weight: 39px;
+}
+    .lastItem-a img{
+   width:120px;
+   height:auto;
+   }
+   .lastItem-b img{
+       width:70px;
+       height:auto;
+   }
+   .lastItem-c img{
+   width:25px;
+   height:auto;
+}
+    }
+@media(max-width:1399px){
+    .tech-item-a{
+        width:51%;
+    }
+    /* .tech-item-top{
+        flex-direction: column;
+            align-items: baseline;
+            padding:30px 0;
+    } */
+}
+@media(max-width:991px){
+    .tech-item-a{
+        width:100%;
+        order:2;
+        
+    }
+   
+    .tech-item-b {
+        order: 3;
+        width: 70%;
+    
+}
+}
+
+@media (max-width:1599px) {
+    .tech-item-title p{
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 600;
+}
+.tech-item h2{
+    font-size: 43px;
+    line-height: 52px;
+}
+    .tech-item-para p{
+    font-size: 18px;
+    line-height: 26px;
+}
+    .tech-item-c-content{
+    font-size: 90px;
+    line-height: 90px;
+    }
+    .whyContent h2{
+    font-size: 48px;
+    line-height: 62px;
+    }
+    .why-title h2{
+    font-size: 42px;
+    line-height: 44px;
+}   
+    .why-para p{
+    font-size: 18px;
+    line-height: 24px;
+    }
+    .why-number p{
+    font-size: 22px;
+    line-height: 22px;
+    }
+    .brandTitle h2{
+    font-size: 48px;
+    line-height: 62px;
+   }
+    .qus-left-inner h3, p{
+        font-size: 22px;
+    line-height: 26px;
+   }
+   .bannerUpper{
+    padding-bottom:380px;
+   }
+    
+}
+@media(max-width:1299px){
+    .bannerUpper{
+    padding-bottom:280px;
+   }
+    .tech-item-c{
+        width:10%;
+    }
+    .tech-item h2{
+    font-size: 38px;
+    line-height: 47px;
+}
+     .tech-item-c-content{
+    font-size: 80px;
+    line-height: 80px;
+    }
+    .whyContent h2{
+    font-size: 40px;
+    line-height: 52px;
+}
+    .whyContent-heading-area{
+    width:450px;
+}
+    .whyContent-para{
+    width:50%;
+}
+    .why-title h2{
+    font-size: 30px;
+    line-height: 30px;
+}   
+     .why-number p{
+    font-size: 20px;
+    line-height: 20px;
+    }
+    .whychoose-img{
+        width:200px;
+    }
+    .whychoose-img2{
+    bottom: -28px;
+}
+    .brandTitle h2{
+    font-size: 40px;
+    line-height: 52px;
+}
+ .qus-left-inner h3, p{
+        font-size: 20px;
+    line-height: 24px;
+   }
+
+}
+@media(max-width:1199px){
+    .bannerUpper{
+    padding-bottom:250px;
+   }
+}
+@media screen and (max-width: 1024px) {
+    .bannerUpper{
+    padding-bottom:290px;
+   }
+    .tech-item-title p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    .tech-item h2{
+    font-size: 35px;
+    line-height: 44px;
+}
+    .tech-item-para p{
+    line-height: 24px;
+}
+     .tech-item-c-content{
+    font-size: 70px;
+    line-height: 70px;
+    }
+    .whyContent h2{
+    font-size: 30px;
+    line-height: 40px;
+    }
+    .whyContent-para{
+    width:60%;
+    }
+    .brandTitle h2{
+    font-size: 30px;
+    line-height: 40px;
+}
+}
+
+
+@media (max-width:991px) {
+    .text-item-c{
+        width:100%;
+        order:1;
+        text-align: left;
+    }
+    .tech-item{
+        flex-direction: column;
+        align-items: baseline;
+        gap:20px;
+    }
+    .whyContent-heading-area{
+        width:100%;
+    }
+    .whyContent{
+        flex-direction: column;
+        gap:30px;
+    }
+     .whyContent-para{
+    width:80%;
+    }
+    .whyCards{
+        flex-direction: column;
+        gap:20px;
+    }
+    .whyCard-left{
+        width:100%;
+        height:280px;
+    }
+     .whyCard-right{
+        width:100%;
+        height:280px;
+    }
+    .whycard2-right{
+        order:2;
+    }
+    .brandlogo-imgbox{
+        width:190px;
+    }
+    .brandSlider{
+        margin-top: 20px;
+    }
+    .testimonal-item-hidden{
+        display: none;
+    }
+   .blog-item-hidden2{
+    display: none;
+   }
+   .faqContainer{
+    flex-direction: column;
+    gap:10px;
+    /* margin-bottom: 100px;; */
+   }
+   .faq-left,
+   .faq-right{
+    width:100%;
+   }
+   .bannerUpper{
+    padding-bottom:310px;
+   }
+    
+}
+@media(max-width:767px){
+    .bannerUpper{
+    padding-bottom:290px;
+   }
+     .tech-item-b {
+        width: 100%;
+    }
+    .tech-item h2{
+    font-size: 30px;
+    line-height: 38px;
+}
+     .tech-item-c-content{
+    font-size: 60px;
+    line-height: 60px;
+    }
+    .tech-item-c-content span{ 
+    font-size: 14px;
+    line-height: 1.5;
+    }
+     .whyContent-para{
+    width:100%;
+    }
+    .why-title h2{
+    font-size: 25px;
+    line-height: 25px;
+    }      
+    .why-para p{
+    font-size: 16px;
+    line-height: 20px;
+    } 
+     .why-number p{
+    font-size: 18px;
+    line-height: 18px;
+    }
+    .whyCards{
+        padding: 10px;
+    }
+    .whyCard-left{
+        height:auto;
+    }
+    .whyCard-left{
+        height:auto;
+    }
+    .right-bg-card{
+        filter: blur(150px);
+        width: 100%;
+        height: 140px;
+        top: inherit;
+        bottom: 0;
+        transform: inherit;
+
+    }
+    .whychoose-img{
+        position: inherit;
+        transform: translateY(0);
+        top: inherit;
+        right: inherit;
+        margin: 0 auto;
+        width:220px;
+        margin-top: 15px;;
+    }
+    .whyCard-right{
+        width:100%;
+        height:auto;
+    }
+    .whychoose-img2{
+    bottom: inherit;
+    }
+    .blog-item-hidden3{
+        display: none;
+    }
+     .qus-left-inner h3, p{
+        font-size: 18px;
+    line-height: 26px;
+   }
+} 
+@media(max-width:670px){
+     .bannerUpper{
+    padding-bottom:270px;
+   }
+}
+@media (max-width:590px) {
+  .bannerUpper{
+    padding-bottom:200px;
+   }   
+}
+@media (max-width:480px) {
+  .bannerUpper{
+    padding-bottom:130px;
+   }   
+}
+@media (max-width:430px){
+    .bannerUpper{
+    padding-bottom:80px;
+   }   
+     .tech-item-c-content{
+    font-size: 50px;
+    line-height: 50px;
+    }
+    .tech-item-para p{
+    font-size: 16px;
+    line-height: 20px;
+}
+    .whyContent h2{
+    font-size: 26px;
+    line-height: 36px;
+    }
+    .brandTitle h2{
+    font-size: 26px;
+    line-height: 36px;
+}
+ .qus-left-inner h3, p{
+        font-size: 16px;
+    line-height: 20px;
+   }
+}

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyxel&Flamingo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+NZ+Guides&family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="./assets/css/style.css"/>
+    <link rel="stylesheet" href="./assets/css/responsive.css"/>
+    
+</head>
+<body>
+    <!-- Header start -->
+    <header>
+        <div class="container">
+            <div class="headerItem">
+                <a href="javascript:void(0)"><img src="./assets/images/lyxel-logo.svg" alt="Logo-image" height="40" width="200"/></a>
+                <div class="center navbarCollapse" id="navMenu">
+                    <div class="cross-btn" id="crossBtn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-x-circle" viewBox="0 0 16 16">
+                        <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
+                        <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+                        </svg>
+                    </div>
+                    <nav  class="navbar">
+                        <ul>
+                            <li><a href="javascript:void(0)">We</a></li>
+                            <li class="megamenu-item"><a href="" id="megamenuBtn">Deliver +</a>
+                                <div class="megaMenu">
+                                    <a href="javascript:void(0)">Technology</a>
+                                    <a href="javascript:void(0)">Shopify</a>
+                                    <a href="javascript:void(0)">Shopify Plus</a>
+                                    <a href="javascript:void(0)">SEO</a>
+                                    <a href="javascript:void(0)">Media Creative Optimisation</a>
+                                    <a href="javascript:void(0)">Full Funnel Marketing</a>
+                                    <a href="javascript:void(0)">Third Party Marketplaces</a>
+                                    <a href="javascript:void(0)">Automation</a>
+                                    <a href="javascript:void(0)">GA4 Migration</a>
+                                    <a href="javascript:void(0)">Cloud Services</a>
+                                    <a href="javascript:void(0)">Cyber Security</a>
+                                </div>
+                            </li>
+                            <li class="megamenu-item"><a href="javascript:void(0)">Outcomes +</a>
+                                 <div class="megaMenu">
+                                    <a href="javascript:void(0)">Case Studies</a>
+                                    <a href="javascript:void(0)">Blogs</a>
+                                </div>
+                            </li>
+                            <li class="megamenu-item"><a href="javascript:void(0)">Elevate +</a>
+                                 <div class="megaMenu">
+                                    <a href="javascript:void(0)">The Marketers Compass - Jan '26</a>
+                                    <a href="javascript:void(0)">Scaling Beyond Borders</a>
+                                    <a href="javascript:void(0)">The Festive Edit</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="mobile-talk-btn">
+                        <div class="talk-btn">
+                            <a href="javascript:void(0)">Let's Talk
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="talk-btn">
+                        <a href="javascript:void(0)">Let's Talk
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="toggleBtn" id="navBtn">
+                    <a href="javascript:void(0)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header end -->
+
+    <!-- Banner Section start-->
+    <section>
+        <div class="bannerSection">
+            <div class="section-bg">
+                <img src="./assets/images/banner-bg.png" />
+            </div>
+            <div class="container">
+                <div class="bannerUpper">
+                    <div class="bannerUpperContent">
+                        <p>Website & Web Development Services</p>
+                        <h1>Crafting Digital Experiences That Inspire & Convert</h1>
+                        <a href="javascript:void(0)" class="bannerLeft scroll-btn-mobile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-arrow-down-circle" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"/>
+                            </svg>
+                            <span>Scroll Down to Explore More</span>
+                        </a>
+                        <div class="bannerUpper-img bannerRight">
+                            <img src="./assets/images/banner-right-logo.svg" alt=""/>
+                        </div>
+                        <a href="javascript:void(0)" class="bannerLeft scroll-btn-desktop">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-arrow-down-circle" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"/>
+                            </svg>
+                            <span>Scroll Down to Explore More</span>
+                        </a>
+                    </div>
+                    <div class="bannerLaptop">
+                        <img src="./assets/images/banner-laptop.png" alt="Laptop-img"/>
+                    </div>
+                </div>
+                <div class="bannerLower">
+                    <div class="bannerLower-text">
+                        <p>In a digital first approach where first impressions matter, your website or app is not just a platform—it's a powerful business tool. As a leading website design agency, we blend cutting-edge technology integration with elegant ui ux design to deliver websites and applications that captivate users and drive business growth.</p>
+                    </div>
+                    <div class="bannerLower-text">
+                        <p>From Shopify websites for ecommerce businesses to bespoke B2B solutions, our expertise spans across industries and technologies—including WordPress ecommerce, low-code/no-code development, and microsite design. Whether you need a full-scale application or a sleek, conversion-focused microsite, we deliver solutions that embody both sophistication and functionality.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner Section end -->
+    
+    <!-- Tech Section start-->
+    <section class="tech-section">
+        <div class="container">
+            <div class="tech-accordian">
+                <div class=" tech-item tech-item-top">
+                    <div class="tech-item-a">
+                        <div class="tech-item-title"><p>User Experience(UX) Design</p></div>
+                        <h2>Shaping Memorable Digital Journeys</h2>
+                    </div>
+                    <div class="tech-item-b">
+                        <div class="tech-item-para"><p>At the core of every successful digital product lies a seamless user experience. Our UX design process ensures that your website or app is intuitive, user-centered, and optimized for performance.</p></div>
+                    </div>
+                    <div class="tech-item-c">
+                        <div class="tech-item-c-content">01
+                            <span><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="tech-accordian">
+                <div class=" tech-item tech-item-top">
+                    <div class="tech-item-a">
+                        <div class="tech-item-title"><p>User Experience(UX) Design</p></div>
+                        <h2>Art Meets<br> Functionality</h2>
+                    </div>
+                    <div class="tech-item-b">
+                        <div class="tech-item-para"><p>At the core of every successful digital product lies a seamless user experience. Our UX design process ensures that your website or app is intuitive, user-centered, and optimized for performance.</p></div>
+                    </div>
+                    <div class="tech-item-c">
+                        <div class="tech-item-c-content">02
+                            <span><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="tech-accordian">
+                <div class=" tech-item tech-item-top">
+                    <div class="tech-item-a">
+                        <div class="tech-item-title"><p>User Experience(UX) Design</p></div>
+                        <h2>Building The<br/>Future</h2>
+                    </div>
+                    <div class="tech-item-b">
+                        <div class="tech-item-para"><p>At the core of every successful digital product lies a seamless user experience. Our UX design process ensures that your website or app is intuitive, user-centered, and optimized for performance.</p></div>
+                    </div>
+                    <div class="tech-item-c">
+                        <div class="tech-item-c-content">03
+                            <span><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="tech-accordian">
+                <div class=" tech-item tech-item-top">
+                    <div class="tech-item-a">
+                        <div class="tech-item-title"><p>User Experience(UX) Design</p></div>
+                        <h2>Designed To Be<br/>Discovered</h2>
+                    </div>
+                    <div class="tech-item-b">
+                        <div class="tech-item-para"><p>At the core of every successful digital product lies a seamless user experience. Our UX design process ensures that your website or app is intuitive, user-centered, and optimized for performance.</p></div>
+                    </div>
+                    <div class="tech-item-c">
+                        <div class="tech-item-c-content">04
+                            <span><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="tech-accordian">
+                <div class=" tech-item tech-item-top">
+                    <div class="tech-item-a">
+                        <div class="tech-item-title"><p>User Experience(UX) Design</p></div>
+                        <h2>Turning Clicks Into<br>Customers</h2>
+                    </div>
+                    <div class="tech-item-b">
+                        <div class="tech-item-para"><p>At the core of every successful digital product lies a seamless user experience. Our UX design process ensures that your website or app is intuitive, user-centered, and optimized for performance.</p></div>
+                    </div>
+                    <div class="tech-item-c">
+                        <div class="tech-item-c-content">05
+                            <span><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                </svg>
+                            </span>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tech Section end-->
+
+    <!-- Why Choose Us start -->
+    <section class="whyChoose-section">
+        <div class="container">
+            <div class="whyContent">
+                <h2 class="whyContent-heading-area">Why Choos Us <br>As Your Website Design<br/> Agency?</h2>
+                <div class="whyContent-para"><p>With over a decade of experience, we deliver future-proof digital solutions that blend creative excellence with technical precision. Our agile process, combined with a relentless focus on innovation, ensures every project exceeds expectations. We bring together strategy, creativity, and technology to craft solutions that resonate. This blend is what sets us apart as a trusted tech creative agency for brands aiming to stay ahead of any competition ahead.</p></div>
+            </div>
+            <div class="whyCards">
+                <div class="whycard whyCard-left">
+                    <div class="why-number"><p>01</p></div>
+                    <div class="why-title"><h2>12+ Years<br/> Of Experience</h2></div>
+                    <div class="why-para"><p>Mastering Design,<br/> Developemt, And Technology<br/> Integration.</p></div>
+                </div>
+                <div class="whycard whyCard-right">
+                    <div class="right-bg-card"></div>
+                    <div class="why-number"><p>02</p></div>
+                    <div class="why-title"><h2>Full-Funnel<br/>Strategy</h2></div>
+                    <div class="why-para"><p>Mastering Design,<br/> Developemt, And Technology<br/> Integration.</p></div>
+                    <div class="whychoose-img"><img src="./assets/images/whychoose-img1.svg" alt="Why Choose- Image"/></div>
+                </div>
+            </div>
+            <div class="whyCards whyCards2">
+                 <div class="whycard whyCard-right whycard2-right">
+                    <div class="right-bg-card"></div>
+                    <div class="why-number"><p>03</p></div>
+                    <div class="why-title"><h2>Tailored<br/>Solutions</h2></div>
+                    <div class="why-para"><p>Mastering Design,<br/> Developemt, And Technology<br/> Integration.</p></div>
+                    <div class="whychoose-img whychoose-img2"><img src="./assets/images/whychoose-img2.svg" alt="Why Choose- Image"/></div>
+                </div>
+                <div class="whycard whyCard-left">
+                    <div class="why-number"><p>04</p></div>
+                    <div class="why-title"><h2>Innovation-<br/>Driven</h2></div>
+                    <div class="why-para"><p>Mastering Design,<br/> Developemt, And Technology<br/> Integration.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Why Choose Us end -->
+
+    <!-- Reach Out Us start -->
+     <section class="reachOut-section">
+        <div class="reach-bg">
+            <img src="./assets/images/left-bg.png"/>
+        </div>
+        <div class="container">
+            <div class="reachButton">
+            <div class="talk-btn">
+                <a href="javascript:void(0)">Reach Out To Us</a>
+            </div>
+            </div>
+        </div>
+     </section>
+    <!-- Reach Out Us end -->
+
+     <!-- Brand Trust start -->
+      <section class="brandSection">
+        <div class="container">
+            <div class="brandTitle">
+                <h2>Brand That Trust Us</h2>
+            </div>
+        </div>
+        <div class="brandSlider">
+            <div class="brandSlider-upper">
+                <div class="brandSlider-row swiper continuous-slider">
+                    <div class="swiper-wrapper">
+                    <div class="brand-logo swiper-slide">
+                        
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/amd.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/hindware.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/asics.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/pansonic.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/honeywell.svg"/>
+                        </div>
+                    </div>
+                     <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/amd.svg"/>
+                        </div>
+                    </div>
+                     <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/hindware.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/amd.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/hindware.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/asics.svg"/>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="brandSlider-upper brandSlider-lower">
+                <div class="brandSlider-row swiper continuous-slider2">
+                    <div class="swiper-wrapper">
+                    <div class="brand-logo swiper-slide">
+                        
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/vogue.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/reebok.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/miller.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/gq.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/asics.svg"/>
+                        </div>
+                    </div>
+                     <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/philips.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/vogue.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/reebok.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo swiper-slide">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/miller.svg"/>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="brandSlider-upper brandSlider-lower">
+                <div class="brandSlider-row">
+                    <div class="brand-logo">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/reebok.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/pansonic.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/hindware.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/gq.svg"/>
+                        </div>
+                    </div>
+                    <div class="brand-logo">
+                        <div class="brandlogo-imgbox">  
+                            <img src="./assets/images/miller.svg"/>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+      </section>
+     <!-- Brand Trust end -->
+
+      <!-- Testimonals start -->
+        <section class="testimonalSection">
+            <div class="container">
+                <div class="testimonal-title brandTitle"><h2>What Our Client Say</h2></div>
+                <div class="testimonalSlider">
+                    <div class="testimonal-cards">
+                            <div class="testimonal-item">
+                                <div class="testimonal-upper">
+                                    <p>It’s great working with your agency, the team is always supportive and cooperative with us. It's been more than 3 years since w </p>
+                                </div>
+                                <div class="testimonal-lower">
+                                    <div class="testimonal-left">
+                                        <div class="testimonal-name"><p>Sonal Maheshwari</p></div>
+                                        <div class="testimonal-sub-title"><p>Biotique<br>Business Development Manager</p></div>
+                                    </div>
+                                    <div class="testimonal-img">
+                                        <img src="./assets/images/Sonal.jpg" alt="Testimonal Image" height="100" width="100">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonal-item testimonal-item-hidden">
+                                <div class="testimonal-upper">
+                                    <p>It’s great working with your agency, the team is always supportive and cooperative with us. It's been more than 3 years since w </p>
+                                </div>
+                                <div class="testimonal-lower">
+                                    <div class="testimonal-left">
+                                        <div class="testimonal-name"><p>Sonal Maheshwari</p></div>
+                                        <div class="testimonal-sub-title"><p>Biotique<br>Business Development Manager</p></div>
+                                    </div>
+                                    <div class="testimonal-img">
+                                        <img src="./assets/images/Sonal.jpg" alt="Testimonal Image" height="100" width="100">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonal-item testimonal-item-hidden">
+                                <div class="testimonal-upper">
+                                    <p>It’s great working with your agency, the team is always supportive and cooperative with us. It's been more than 3 years since w </p>
+                                </div>
+                                <div class="testimonal-lower">
+                                    <div class="testimonal-left">
+                                        <div class="testimonal-name"><p>Sonal Maheshwari</p></div>
+                                        <div class="testimonal-sub-title"><p>Biotique<br>Business Development Manager</p></div>
+                                    </div>
+                                    <div class="testimonal-img">
+                                        <img src="./assets/images/Sonal.jpg" alt="Testimonal Image" height="100" width="100">
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+       </section>
+      <!-- Testimonals end -->
+
+       <!-- Blog Section start -->
+        <section class="blogSection">
+            <div class="container">
+                <div class="blogTitle brandTitle"><h2>Our Blogs</h2></div>
+                <div class="blogSlider">
+                    <div class="blogCard slider blogSwiper">
+                        <div class="swiper-wrapper">
+                        <div class="blogItem swiper-slide">
+                            <div class="blog-imgbox"><img src="./assets/images/blog-img1.jpg" alt="BlogImage"/></div>
+                            <div class="blog-date"><p>Jan 20,2023</p></div>
+                            <div class="blog-title"><p>How To Trust Your Intuition When You'r Making A Decision</p></div>
+                            <div class="blog-footer">
+                                <div class="blog-left"><p>By LyxelandFlamingo</p></div>
+                                <div class="blog-right"><a href="">Continue Reading <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                    </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blogItem swiper-slide">
+                            <div class="blog-imgbox"><img src="./assets/images/blog-img2.jpg" alt="BlogImage"/></div>
+                            <div class="blog-date"><p>Jan 20,2023</p></div>
+                            <div class="blog-title"><p>How To Trust Your Intuition When You'r Making A Decision</p></div>
+                            <div class="blog-footer">
+                                <div class="blog-left"><p>By LyxelandFlamingo</p></div>
+                                <div class="blog-right"><a href="">Continue Reading <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                    </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blogItem swiper-slide">
+                            <div class="blog-imgbox"><img src="./assets/images/blog-img3.jpg" alt="BlogImage"/></div>
+                            <div class="blog-date"><p>Jan 20,2023</p></div>
+                            <div class="blog-title"><p>How To Trust Your Intuition When You'r Making A Decision</p></div>
+                            <div class="blog-footer">
+                                <div class="blog-left"><p>By LyxelandFlamingo</p></div>
+                                <div class="blog-right"><a href="">Continue Reading <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                    </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blogItem swiper-slide">
+                            <div class="blog-imgbox"><img src="./assets/images/blog-img2.jpg" alt="BlogImage"/></div>
+                            <div class="blog-date"><p>Jan 20,2023</p></div>
+                            <div class="blog-title"><p>How To Trust Your Intuition When You'r Making A Decision</p></div>
+                            <div class="blog-footer">
+                                <div class="blog-left"><p>By LyxelandFlamingo</p></div>
+                                <div class="blog-right"><a href="">Continue Reading <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                                    </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       <!-- Blog Section end -->
+
+        <!-- FAQ Section start -->
+         <section class="faqSection">
+            <div class="container">
+                <div class="faqTitle brandTitle"><h2>FAQs</h2></div>
+                <div class="faqContainer">
+                    <div class="faq-left">
+                        <div class="faq-left-item">
+                            <div class="faq-border"></div>
+                            <div class="faq-question">
+                                <div class="qus-left">
+                                    <div class="qus-left-inner">
+                                        <p>01</p>
+                                        <h3>Do You Specialize In Shopify And WordPress Ecommerce</h3>
+                                    </div>
+                                </div>
+                                <div class="qus-right">
+                                    <span class="plus">+</span>
+                                </div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-para tech-item-para"><p>Yes, we build custom Shopify and WordPress ecommerce solutions tailored to your business needs.</p></div>
+                            </div>
+                        </div>
+                        <div class="faq-left-item">
+                            <div class="faq-border"></div>
+                            <div class="faq-question">
+                                <div class="qus-left">
+                                    <div class="qus-left-inner">
+                                        <p>02</p>
+                                        <h3>Do You Specialize In Shopify And WordPress Ecommerce</h3>
+                                    </div>
+                                </div>
+                                <div class="qus-right">
+                                    <span class="plus">+</span>
+                                </div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-para tech-item-para"><p>Yes, we build custom Shopify and WordPress ecommerce solutions tailored to your business needs.</p></div>
+                            </div>
+                        </div>
+                        <div class="faq-left-item">
+                             <div class="faq-border"></div>
+                            <div class="faq-question">
+                                <div class="qus-left">
+                                    <div class="qus-left-inner">
+                                        <p>03</p>
+                                        <h3>Do You Specialize In Shopify And WordPress Ecommerce</h3>
+                                    </div>
+                                </div>
+                                <div class="qus-right">
+                                    <span class="plus">+</span>
+                                </div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-para tech-item-para"><p>Yes, we build custom Shopify and WordPress ecommerce solutions tailored to your business needs.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-right">
+                        <div class="faq-left-item">
+                            <div class="faq-border"></div>
+                            <div class="faq-question">
+                                <div class="qus-left">
+                                    <div class="qus-left-inner">
+                                        <p>04</p>
+                                        <h3>Do You Specialize In Shopify And WordPress Ecommerce</h3>
+                                    </div>
+                                </div>
+                                <div class="qus-right">
+                                    <span class="plus">+</span>
+                                </div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-para tech-item-para"><p>Yes, we build custom Shopify and WordPress ecommerce solutions tailored to your business needs.</p></div>
+                            </div>
+                        </div>
+                        <div class="faq-left-item">
+                             <div class="faq-border"></div>
+                            <div class="faq-question">
+                                <div class="qus-left">
+                                    <div class="qus-left-inner">
+                                        <p>05</p>
+                                        <h3>Do You Specialize In Shopify And WordPress Ecommerce</h3>
+                                    </div>
+                                </div>
+                                <div class="qus-right">
+                                    <span class="plus">+</span>
+                                </div>
+                            </div>
+                            <div class="faq-answer">
+                                <div class="faq-answer-para tech-item-para"><p>Yes, we build custom Shopify and WordPress ecommerce solutions tailored to your business needs.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+        <!-- FAQ Section end -->
+
+    <!-- Footer start -->
+     <footer>
+        <div class="container">
+            <div class="footer-future">
+                <img src="./assets/images/banner-right-logo.svg" alt="Future-Image">
+            </div>
+            <div class="footerContent">
+                <div class="footer-para"><p>Have a Project In Mind?</p></div>
+                <div class="footer-title"><h2>Let's Build The Future Together</h2></div>
+                <div class="talk-btn footer-talk-btn">
+                        <a href="javascript:void(0)">Let's Talk
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/>
+                            </svg>
+                        </a>
+                </div>
+            </div>
+             <div class="footerLast footer-last-mobile">
+                <div class="lastItem lastItem-a"><img src="./assets/images/DigitalOceann.svg" alt="DigitalOcean Image"/></div>
+                <div class=" lastItem lastItem-a lastItem-b"><img src="./assets/images/shopify.svg" alt="Shopify-image" /></div>
+                <div class="lastItem lastItem-c"><img src="./assets/images/P.svg" alt="P-img" /></div>
+            </div>
+            <div class="footerSocialItems">
+                <div class="footerCopyright"><p>@2026 Lyxel&Flamingo</p></div>
+                <div class="socialItems item2">
+                    <ul>
+                        <li><a href="javascript:void(0)">Facebook</a></li>
+                        <li>|</li>
+                        <li><a href="javascript:void(0)">Instagram</a></li>
+                        <li>|</li>
+                        <li><a href="javascript:void(0)">YouTube</a></li>
+                        <li>|</li>
+                        <li><a href="javascript:void(0)">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footerLast footer-last-desktop">
+                <div class="lastItem lastItem-a"><img src="./assets/images/DigitalOceann.svg" alt="DigitalOcean Image"/></div>
+                <div class=" lastItem lastItem-a lastItem-b"><img src="./assets/images/shopify.svg" alt="Shopify-image" /></div>
+                <div class="lastItem lastItem-c"><img src="./assets/images/P.svg" alt="P-img" /></div>
+            </div>
+        </div>
+     </footer> 
+     <!-- Footer end -->
+
+      <!-- Sticky Button start -->
+      <section class="stickyBtn">
+        <div class="talk-btn stickyTalk-btn">
+                        <a href="javascript:void(0)">Let's Talk
+                        </a>
+        </div>
+      </section>
+      <!-- Sticky Button end -->
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="./assets/js/script.js" ></script>
+</body>
+</html>
